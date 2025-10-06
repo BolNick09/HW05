@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  backend:
+    build: ./MyBackend
+    ports:
+      - "5044:8080"
+  frontend:
+    build: ./my-frontend
+    ports:
+      - "3000:80"
